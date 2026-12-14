@@ -4,7 +4,7 @@
 
 在支付系統、BI 報表、博弈平台等高流量、重一致性的業務中設計並實作核心架構。擅長系統效能優化、架構設計，以及和 AI 協作開發。
 
-📄 [完整履歷（PDF）](./resume.pdf)　·　📍 Taipei, Taiwan　·　✉️ thinklikes@gmail.com
+📄 [完整履歷（PDF）](./resume.pdf)　·　📝 [部落格](https://coder-adventure.pages.dev/)　·　📍 Taipei, Taiwan　·　✉️ thinklikes@gmail.com
 
 ---
 
@@ -55,6 +55,26 @@
 | 🛡️ **一致性** | 金流與遊戲數據不能錯 | 日交易量 3 萬筆以上的支付流程、每日 20 萬筆遊戲數據寫入的穩定與一致 |
 | 🧪 **可維護** | 測試先補上，改動才敢做 | go test 一個月覆蓋率 0% → 30%；PHPUnit 覆蓋率達 50% |
 | 🤖 **AI 協作** | AI 寫得快，人負責判斷與驗收 | 用 Claude Code 協作開發，產出一律經過測試與審查才算完成 |
+
+---
+
+## 📝 部落格：[中年碼農的職場奇妙冒險](https://coder-adventure.pages.dev/)
+
+我在公司裡從零建立各種 AI 應用，再把過程寫成第一人稱的紀錄；另外也寫給非工程師看的 AI 省時小工具教學。
+
+**🤖 中年碼農的 AI 職場冒險記**：在公司從零打造 RAG 知識庫的實戰紀錄
+
+- [（1）新公司，與一個天真的知識庫狂想](https://coder-adventure.pages.dev/posts/rag/rag-1-is-rag-the-answer/)
+- [（2）沒有珍珠的奶茶不是珍珠奶茶，沒有資料的知識庫不是知識庫](https://coder-adventure.pages.dev/posts/rag/rag-2-no-data-no-knowledge-base/)
+
+**🛠️ AI 省時小工具**：寫給不懂技術的人的 AI 操作教學
+
+- [用 ChatGPT 串接 GitHub，做一個自己的個人網站](https://coder-adventure.pages.dev/posts/ai-tools/chatgpt-github-pages-website/)
+- [不用寫程式：做一個會自動回話的 LINE Bot](https://coder-adventure.pages.dev/posts/ai-tools/line-reply-bot/)
+- [用手機讓 Claude、ChatGPT、Gemini 透過 Notion 玩成語接龍](https://coder-adventure.pages.dev/posts/ai-tools/ai-relay-notion/)
+- [用 Meta Muse 之前，先看懂資安與資料蒐集](https://coder-adventure.pages.dev/posts/ai-tools/meta-muse-privacy-check/)
+
+👉 [看所有文章](https://coder-adventure.pages.dev/)
 
 ---
 
@@ -155,4 +175,4 @@
 
 ---
 
-📫 歡迎聯絡：thinklikes@gmail.com　·　📄 [下載履歷](./resume.pdf)
+📫 歡迎聯絡：thinklikes@gmail.com　·　📝 [部落格](https://coder-adventure.pages.dev/)　·　📄 [下載履歷](./resume.pdf)
